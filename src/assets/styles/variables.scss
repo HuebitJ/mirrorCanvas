@@ -1,0 +1,88 @@
+:root {
+  --mc-sidebar-width: 220px;
+  --mc-header-height: 56px;
+  --mc-radius-small: 4px;
+  --mc-radius-base: 8px;
+  --mc-radius-large: 12px;
+  --mc-transition-base: 0.25s ease;
+
+  // 默认浅色配色（未设置 data-theme 时的兜底，与 :root[data-theme='light'] 一致）
+  --mc-bg-primary: #ffffff;
+  --mc-bg-secondary: #f5f7fa;
+  --mc-bg-tertiary: #eef1f6;
+  --mc-bg-hover: #e4e7ed;
+  --mc-bg-active: #dce3ec;
+  --mc-text-primary: #1f2d3d;
+  --mc-text-secondary: #5a6a7f;
+  --mc-text-tertiary: #8c9bb0;
+  --mc-border-color: #dcdfe6;
+  --mc-divider-color: #e4e7ed;
+  --mc-shadow-color: rgba(0, 0, 0, 0.06);
+  --mc-accent: #67c23a;
+  --mc-accent-light: #f0f9eb;
+  --mc-success: #67c23a;
+  --mc-warning: #e6a23c;
+  --mc-danger: #f56c6c;
+  --mc-connection-line: #4b5563;
+  --mc-flow-line: #15803d;
+  --mc-card-bg: #f3f4f6;
+  --mc-card-stroke: #d1d5db;
+  --mc-card-stroke-active: #67c23a;
+  --mc-placeholder-icon: #9ca3af;
+  --mc-group-bg: #f0f9eb;
+  --mc-group-stroke: #c5e0b4;
+}
+
+:root[data-theme='light'] {
+  --mc-bg-primary: #ffffff;
+  --mc-bg-secondary: #f5f7fa;
+  --mc-bg-tertiary: #eef1f6;
+  --mc-bg-hover: #e4e7ed;
+  --mc-bg-active: #dce3ec;
+  --mc-text-primary: #1f2d3d;
+  --mc-text-secondary: #5a6a7f;
+  --mc-text-tertiary: #8c9bb0;
+  --mc-border-color: #dcdfe6;
+  --mc-divider-color: #e4e7ed;
+  --mc-shadow-color: rgba(0, 0, 0, 0.06);
+  --mc-accent: #67c23a;
+  --mc-accent-light: #f0f9eb;
+  --mc-success: #67c23a;
+  --mc-warning: #e6a23c;
+  --mc-danger: #f56c6c;
+  --mc-connection-line: #4b5563;
+  --mc-flow-line: #15803d;
+  --mc-card-bg: #f3f4f6;
+  --mc-card-stroke: #d1d5db;
+  --mc-card-stroke-active: #67c23a;
+  --mc-placeholder-icon: #9ca3af;
+  --mc-group-bg: #f0f9eb;
+  --mc-group-stroke: #c5e0b4;
+}
+
+:root[data-theme='dark'] {
+  --mc-bg-primary: #141414;
+  --mc-bg-secondary: #1d1d1d;
+  --mc-bg-tertiary: #262626;
+  --mc-bg-hover: #2c2c2c;
+  --mc-bg-active: #333333;
+  --mc-text-primary: #e0e0e0;
+  --mc-text-secondary: #a0a0a0;
+  --mc-text-tertiary: #737373;
+  --mc-border-color: #303030;
+  --mc-divider-color: #2a2a2a;
+  --mc-shadow-color: rgba(0, 0, 0, 0.25);
+  --mc-accent: #85ce61;
+  --mc-accent-light: #1a2e1a;
+  --mc-success: #85ce61;
+  --mc-warning: #ebb563;
+  --mc-danger: #f78989;
+  --mc-connection-line: #ffffff;
+  --mc-flow-line: #22c55e;
+  --mc-card-bg: #262626;
+  --mc-card-stroke: #3a3a3a;
+  --mc-card-stroke-active: #85ce61;
+  --mc-placeholder-icon: #737373;
+  --mc-group-bg: #1a2e1a;
+  --mc-group-stroke: #4a6b3a;
+}

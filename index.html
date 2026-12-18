@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      // 首屏主题防闪：CSS 生效前根据本地设置写入 data-theme（默认 light，与 app store 默认一致）
+      ;(function () {
+        document.documentElement.dataset.theme = localStorage.getItem('mc-theme') || 'light'
+      })()
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mirror Creator</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

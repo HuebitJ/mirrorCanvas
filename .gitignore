@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+**/dist/
+*.tsbuildinfo
+
+# Local package artifacts
+*.tgz
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*-err.txt
+
+# Local / temporary directories
+.backup/
+.dbg/
+.screenshots/
+.trae/
+.vscode/
+debug-*.md
+
+# Local environment overrides
+.env.local
+.env.*.local
+
+# Editor and OS files
+.idea/
+.DS_Store
+Thumbs.db

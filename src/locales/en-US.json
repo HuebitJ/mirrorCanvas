@@ -1,0 +1,52 @@
+{
+  "common": {
+    "editor": "Editor",
+    "agent": "AI Agent",
+    "appCenter": "App Center",
+    "settings": "Settings",
+    "theme": "Theme",
+    "language": "Language",
+    "search": "Search",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "add": "Add",
+    "close": "Close",
+    "welcome": "Welcome back"
+  },
+  "editor": {
+    "addScene": "Add Scene",
+    "addBranch": "Add Branch",
+    "preview": "Preview",
+    "zoomIn": "Zoom In",
+    "zoomOut": "Zoom Out",
+    "properties": "Properties",
+    "sceneName": "Scene Name",
+    "sceneDesc": "Scene Description",
+    "noSceneSelected": "No scene selected"
+  },
+  "agent": {
+    "title": "AI Creative Assistant",
+    "placeholder": "Describe your creative intent, e.g. create an opening scene",
+    "send": "Send",
+    "newSession": "New Session",
+    "emptySession": "No messages yet, start a conversation",
+    "thinking": "Thinking..."
+  },
+  "apps": {
+    "poster": "Poster Generator",
+    "storyboard": "Storyboard Tool",
+    "mindmap": "Mind Map",
+    "posterDesc": "Quickly generate promotional posters",
+    "storyboardDesc": "Visualize storyboards",
+    "mindmapDesc": "Organize creative ideas"
+  },
+  "settings": {
+    "appearance": "Appearance",
+    "themeMode": "Theme Mode",
+    "language": "Interface Language",
+    "project": "Project",
+    "about": "About"
+  }
+}

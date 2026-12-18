@@ -1,0 +1,77 @@
+{
+  "name": "@mirror/canvas",
+  "version": "0.6.23",
+  "description": "Mirror 画布编辑器：可嵌入任意 Vue3 项目的画布服务包（节点式画布 + 媒体播放 + 工具集）",
+  "type": "module",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.umd.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.umd.cjs",
+      "default": "./dist/index.js"
+    },
+    "./style.css": "./dist/index.css",
+    "./dist/index.css": "./dist/index.css",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "vite build",
+    "typecheck": "vue-tsc --noEmit",
+    "prepublishOnly": "npm run typecheck && npm run build"
+  },
+  "keywords": [
+    "canvas",
+    "editor",
+    "leafer",
+    "node-editor",
+    "vue3"
+  ],
+  "peerDependencies": {
+    "@element-plus/icons-vue": "^2.3.0",
+    "element-plus": "^2.7.0",
+    "leafer-ui": "^1.3.0",
+    "vue": "^3.4.0"
+  },
+  "dependencies": {
+    "@leafer-in/editor": "^1.0.0",
+    "@vicons/carbon": "^0.13.0",
+    "@vicons/fluent": "^0.13.0",
+    "@webav/av-canvas": "^1.2.7",
+    "@webav/av-cliper": "^1.2.7",
+    "audiobuffer-to-wav": "^1.0.0",
+    "browser-md5-file": "^1.1.1",
+    "cropperjs": "^1.6.2",
+    "fods": "^2.3.0",
+    "fods-vue": "^2.3.0",
+    "indb": "^4.0.1",
+    "lodash-es": "^4.17.21",
+    "mammoth": "^1.12.0",
+    "marked": "^18.0.9",
+    "naive-ui": "^2.38.0",
+    "opfs-tools": "^0.7.4",
+    "three": "^0.185.1",
+    "ts-fns": "^13.1.3",
+    "uuid": "^9.0.1",
+    "vue3-draggable": "^2.0.9",
+    "webcut": "^0.2.9"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.6.0",
+    "browserslist": "^4.28.9",
+    "typescript": "^5.9.3",
+    "vite-plugin-dts": "^4.0.3",
+    "vue-tsc": "^2.0.21"
+  },
+  "browserslist": [
+    "last 2 versions",
+    "Firefox ESR",
+    "Safari >= 14",
+    "not dead"
+  ]
+}

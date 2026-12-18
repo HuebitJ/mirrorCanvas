@@ -1,0 +1,52 @@
+{
+  "common": {
+    "editor": "创作编辑器",
+    "agent": "智能助手",
+    "appCenter": "应用中心",
+    "settings": "设置",
+    "theme": "主题",
+    "language": "语言",
+    "search": "搜索",
+    "save": "保存",
+    "cancel": "取消",
+    "confirm": "确认",
+    "delete": "删除",
+    "add": "添加",
+    "close": "关闭",
+    "welcome": "欢迎回来"
+  },
+  "editor": {
+    "addScene": "添加场景",
+    "addBranch": "添加分支",
+    "preview": "预览",
+    "zoomIn": "放大",
+    "zoomOut": "缩小",
+    "properties": "属性",
+    "sceneName": "场景名称",
+    "sceneDesc": "场景描述",
+    "noSceneSelected": "未选择场景"
+  },
+  "agent": {
+    "title": "AI 创作助手",
+    "placeholder": "输入你的创作意图，例如：帮我生成一个开场场景",
+    "send": "发送",
+    "newSession": "新会话",
+    "emptySession": "暂无消息，开始对话吧",
+    "thinking": "思考中..."
+  },
+  "apps": {
+    "poster": "海报生成器",
+    "storyboard": "分镜工具",
+    "mindmap": "思维导图",
+    "posterDesc": "快速生成推广海报",
+    "storyboardDesc": "可视化故事分镜",
+    "mindmapDesc": "梳理创作思路"
+  },
+  "settings": {
+    "appearance": "外观",
+    "themeMode": "主题模式",
+    "language": "界面语言",
+    "project": "项目",
+    "about": "关于"
+  }
+}

@@ -1,0 +1,17 @@
+// 深色主题补充样式
+// 主要 CSS 变量定义在 variables.scss 中
+
+:root[data-theme='dark'] {
+  --el-bg-color: var(--mc-bg-primary);
+  --el-bg-color-page: var(--mc-bg-secondary);
+  --el-bg-color-overlay: var(--mc-bg-primary);
+  --el-text-color-primary: var(--mc-text-primary);
+  --el-text-color-regular: var(--mc-text-secondary);
+  --el-text-color-secondary: var(--mc-text-tertiary);
+  --el-border-color: var(--mc-border-color);
+  --el-border-color-light: var(--mc-divider-color);
+  --el-fill-color: var(--mc-bg-secondary);
+  --el-fill-color-light: var(--mc-bg-tertiary);
+  --el-fill-color-blank: var(--mc-bg-primary);
+  --el-color-primary: var(--mc-accent);
+}

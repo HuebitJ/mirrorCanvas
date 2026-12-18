@@ -1,0 +1,86 @@
+@use './variables.scss' as *;
+@use './theme-white.scss' as *;
+@use './theme-dark.scss' as *;
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family:
+    'PingFang SC',
+    'Microsoft YaHei',
+    'Helvetica Neue',
+    Helvetica,
+    Arial,
+    sans-serif;
+  font-size: 14px;
+  color: var(--mc-text-primary);
+  background-color: var(--mc-bg-secondary);
+  transition:
+    color var(--mc-transition-base),
+    background-color var(--mc-transition-base);
+}
+
+#app {
+  overflow: hidden;
+}
+
+a {
+  color: var(--mc-accent);
+  text-decoration: none;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--mc-text-tertiary);
+  border-radius: 3px;
+  opacity: 0.4;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  opacity: 0.6;
+}
+
+.mc-card {
+  background-color: var(--mc-bg-primary);
+  border: 1px solid var(--mc-border-color);
+  border-radius: var(--mc-radius-large);
+  box-shadow: 0 2px 12px 0 var(--mc-shadow-color);
+  transition:
+    background-color var(--mc-transition-base),
+    border-color var(--mc-transition-base),
+    box-shadow var(--mc-transition-base);
+}
+
+.mc-flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mc-flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mc-text-ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

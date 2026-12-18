@@ -1,0 +1,116 @@
+// 画布主题 CSS 变量（浅色 / 深色）
+// 宿主可通过覆盖同名变量自定义配色；切换主题设置 html[data-theme] 属性即可。
+// 默认（未设置 data-theme）即暗色主题，第三方宿主开箱即用。
+
+:root {
+  --mc-sidebar-width: 220px;
+  --mc-header-height: 56px;
+  --mc-radius-small: 4px;
+  --mc-radius-base: 8px;
+  --mc-radius-large: 12px;
+  --mc-transition-base: 0.25s ease;
+
+  // 默认暗色配色
+  --mc-bg-primary: #141414;
+  --mc-bg-secondary: #1d1d1d;
+  --mc-bg-tertiary: #262626;
+  --mc-bg-hover: #2c2c2c;
+  --mc-bg-active: #333333;
+  --mc-text-primary: #e0e0e0;
+  --mc-text-secondary: #a0a0a0;
+  --mc-text-tertiary: #737373;
+  --mc-border-color: #303030;
+  --mc-divider-color: #2a2a2a;
+  --mc-shadow-color: rgba(0, 0, 0, 0.25);
+  --mc-accent: #85ce61;
+  --mc-accent-light: #1a2e1a;
+  --mc-success: #85ce61;
+  --mc-warning: #ebb563;
+  --mc-danger: #f78989;
+  --mc-connection-line: #ffffff;
+  --mc-flow-line: #22c55e;
+  --mc-card-bg: #262626;
+  --mc-card-stroke: #3a3a3a;
+  --mc-card-stroke-active: #85ce61;
+  --mc-placeholder-icon: #737373;
+  --mc-group-bg: #1f1f1f;
+  --mc-group-stroke: #4a6b3a;
+  /* 网格线颜色（深色画布上用浅灰细线） */
+  --mc-grid-line: rgba(255, 255, 255, 0.07);
+}
+
+:root[data-theme='light'] {
+  /* 面板/浮层底色（纯白），用于与画布底色形成明显层次 */
+  --mc-bg-primary: #ffffff;
+  /* 画布底色：明显偏灰，令白色卡片浮出，层次清晰 */
+  --mc-bg-secondary: #e8ecf3;
+  --mc-bg-tertiary: #eef1f6;
+  --mc-bg-hover: #dfe4ec;
+  --mc-bg-active: #d2dae6;
+  --mc-text-primary: #0f172a;
+  --mc-text-secondary: #475569;
+  --mc-text-tertiary: #64748b;
+  --mc-border-color: #d3d9e3;
+  --mc-divider-color: #e2e8f0;
+  --mc-shadow-color: rgba(15, 23, 42, 0.1);
+  --mc-accent: #67c23a;
+  --mc-accent-light: #f0f9eb;
+  --mc-success: #67c23a;
+  --mc-warning: #e6a23c;
+  --mc-danger: #f56c6c;
+  --mc-connection-line: #475569;
+  --mc-flow-line: #15803d;
+  /* 卡片用白色，与灰底画布形成强对比；描边加深保证卡片边界清晰 */
+  --mc-card-bg: #ffffff;
+  --mc-card-stroke: #cbd3de;
+  --mc-card-stroke-active: #67c23a;
+  --mc-placeholder-icon: #94a3b8;
+  --mc-group-bg: #dbe2ec;
+  --mc-group-stroke: #8fb877;
+  /* 网格线颜色（浅色画布上用深灰细线） */
+  --mc-grid-line: rgba(15, 23, 42, 0.09);
+}
+
+// element-plus 变量适配（画布内弹窗/控件跟随主题；默认 :root 亦生效）
+:root,
+:root[data-theme='light'],
+:root[data-theme='dark'] {
+  --el-bg-color: var(--mc-bg-primary);
+  --el-bg-color-page: var(--mc-bg-secondary);
+  --el-bg-color-overlay: var(--mc-bg-primary);
+  --el-text-color-primary: var(--mc-text-primary);
+  --el-text-color-regular: var(--mc-text-secondary);
+  --el-text-color-secondary: var(--mc-text-tertiary);
+  --el-border-color: var(--mc-border-color);
+  --el-border-color-light: var(--mc-divider-color);
+  --el-fill-color: var(--mc-bg-secondary);
+  --el-fill-color-light: var(--mc-bg-tertiary);
+  --el-fill-color-blank: var(--mc-bg-primary);
+  --el-color-primary: var(--mc-accent);
+}
+
+// 属性面板提示词输入框（contenteditable）与 @ 引用 chip
+.mc-panel-textarea {
+  // 保留换行与连续空格：分段（<br> / 粘贴文本）不被折叠，保证与提交内容一致
+  white-space: pre-wrap;
+  &:empty::before {
+    content: attr(data-placeholder);
+    color: var(--mc-text-tertiary, #737373);
+    pointer-events: none;
+  }
+  &:focus {
+    border-color: var(--mc-card-stroke-active, #85ce61) !important;
+  }
+}
+
+// 提示词编辑弹窗内的属性面板（同一容器放大展示）：输入框给足高度，便于大段编辑
+.mc-node-input-panel.is-prompt-editor-mode .mc-panel-textarea {
+  min-height: 360px;
+  max-height: 52vh;
+}
+
+// 弹窗内不再需要「标记」与「展开编辑」（已在弹窗中，且标记需回到画布操作）
+.mc-node-input-panel.is-prompt-editor-mode [data-mark-btn],
+.mc-node-input-panel.is-prompt-editor-mode [data-panel-expand] {
+  display: none !important;
+}
