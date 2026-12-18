@@ -99,27 +99,37 @@ npm run preview
 
 ## 使用 `@mirror/canvas` SDK
 
-画布已打包为独立 npm 包，支持两种使用方式，并可与外部 API 双向调用。
+画布已打包为独立包 `@mirror/canvas`，支持两种使用方式，并可与外部 API 双向调用。
 
-### 安装
+### 获取与安装
+
+> 当前 `@mirror/canvas` 尚未发布到 npm 公共仓库，请从本 GitHub 仓库本地构建后安装；后续发布到 npm 后即可直接 `npm install @mirror/canvas`。
+
+先在本地构建画布包：
 
 ```bash
-npm install @mirror/canvas
+git clone https://github.com/HuebitJ/mirrorCanvas.git
+cd mirrorCanvas/packages/canvas
+npm install
+npm run build   # 生成 dist（ESM + UMD + 类型声明）
+npm pack        # 可选：生成 mirror-canvas-x.y.z.tgz
 ```
 
-peer 依赖需宿主自行安装：`vue`、`element-plus`、`leafer-ui`、`@element-plus/icons-vue`。
-
-本地联调可使用 `npm link` 或直接引用打包产物：
+然后在你的项目中安装（peer 依赖需宿主自行安装：`vue`、`element-plus`、`leafer-ui`、`@element-plus/icons-vue`）：
 
 ```bash
-# 方式 A：npm link
-cd packages/canvas && npm run build && npm link
+# 方式 A：直接引用包目录（需先执行上面的 npm run build）
+npm install <仓库路径>/packages/canvas
+
+# 方式 B：安装打包好的 tgz 文件
+npm install <仓库路径>/packages/canvas/mirror-canvas-x.y.z.tgz
+
+# 方式 C：npm link 本地联调
+cd packages/canvas && npm link
 cd your-project && npm link @mirror/canvas
-
-# 方式 B：file: 引用
-cd your-project
-npm install <本地仓库路径>/packages/canvas
 ```
+
+`demo-third-party` 使用 `file:../packages/canvas` 方式接入，运行前需要先在 `packages/canvas` 下执行 `npm run build`。
 
 ### 方式一：Vue 组件接入
 

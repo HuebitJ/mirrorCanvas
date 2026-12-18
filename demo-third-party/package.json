@@ -2,7 +2,7 @@
   "name": "demo-third-party",
   "private": true,
   "version": "0.0.1",
-  "description": "第三方集成示例：通过 npm 安装 @mirror/canvas 并验证双向调用",
+  "description": "第三方集成示例：通过本地 file: 安装 @mirror/canvas 并验证双向调用",
   "type": "module",
   "scripts": {
     "dev": "vite",

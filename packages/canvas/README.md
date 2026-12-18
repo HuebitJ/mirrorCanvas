@@ -46,17 +46,29 @@ cd packages/canvas && npm run build   # 构建画布包（ESM + UMD + .d.ts）
 
 # 画布服务包 @mirror/canvas（第三方快速上手）
 
-画布已打包为独立 npm 包，支持两种使用方式，并可与外部 API 双向调用。
+画布已打包为独立包 `@mirror/canvas`，支持两种使用方式，并可与外部 API 双向调用。
 
 ## 安装
 
+> 当前 `@mirror/canvas` 尚未发布到 npm 公共仓库，请从 GitHub 仓库本地构建后安装；后续发布到 npm 后即可直接 `npm install @mirror/canvas`。
+
 ```bash
-npm install @mirror/canvas
+# 1. 获取源码并构建画布包
+git clone https://github.com/HuebitJ/mirrorCanvas.git
+cd mirrorCanvas/packages/canvas
+npm install
+npm run build   # 生成 dist（ESM + UMD + 类型声明）
+npm pack        # 可选：生成 mirror-canvas-x.y.z.tgz
+
+# 2. 在宿主项目中安装（任选其一）
+cd your-project
+npm install <仓库路径>/packages/canvas                  # file: 引用包目录
+npm install <仓库路径>/packages/canvas/mirror-canvas-x.y.z.tgz  # 安装 tgz
 ```
 
 peer 依赖需宿主自行安装：`vue`、`element-plus`、`leafer-ui`、`@element-plus/icons-vue`。
 
-## 本地联调（未发布 npm 也可使用）
+## 本地联调（npm link）
 
 ### 方式 A：npm link（推荐，与线上 npm 包行为一致）
 

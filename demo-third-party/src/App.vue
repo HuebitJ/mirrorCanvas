@@ -739,7 +739,7 @@ async function runGenTest(
     <!-- 顶部说明 -->
     <header class="demo-header">
       <h1>第三方集成 Demo：@mirror/canvas 双向调用验证</h1>
-      <span class="sub">通过 npm install @mirror/canvas 安装，无任何源码引用</span>
+      <span class="sub">通过 file:/tgz 方式安装 @mirror/canvas，无任何源码引用</span>
     </header>
 
     <div class="demo-body">
