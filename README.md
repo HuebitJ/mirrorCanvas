@@ -3,6 +3,12 @@
 > AI 原生自由画布：面向图像视频创作、互动影游与多分支叙事的前端画布框架。
 
 MirrorCanvas（画布服务包 `@mirror/canvas`）是一个面向 AI 创作场景的自由画布：把文本、图片、音频、视频等节点随意摆到无限画布上，拖一根线就能把生成、处理、编排串成流程，从灵感草稿到成片都能在画布上完成。
+<img width="1805" height="1033" alt="eabb33559e73e4d9e7f7ded3d3299e9d" src="https://github.com/user-attachments/assets/b1a28cda-4b44-405d-8709-0b22e85eae09" />
+<img width="1810" height="1038" alt="e5b5c4036815460f7f0e87af9c53bfaf" src="https://github.com/user-attachments/assets/76332c6b-2ae4-49fa-bdaf-ab98baaf49f5" />
+<img width="1812" height="1086" alt="7f3641faa4b205ef32cf380b66997197" src="https://github.com/user-attachments/assets/06f82e73-4ad7-4172-a22c-ccd435f26e55" />
+
+
+
 
 ## 核心功能与能力范围
 
